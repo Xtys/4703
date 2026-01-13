@@ -1,0 +1,30 @@
+# ────────────────────────────────────────────────
+#           GENERATED OUTPUTS (RAG/NLP)
+# ────────────────────────────────────────────────
+
+# Ignore entire output folders — regenerate when needed
+output/
+outputs/
+results/
+rag_output/
+nlp_a2/*/output/     # catches your specific nlp_a2/s4775476/output/
+
+# Extra safety for any stray large files
+**/ranker*.json
+**/reranker*.json
+rag_run_*.json
+*.zip
+
+# Python / general junk
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+
+# Other common ignores (optional, but good)
+*.log
+*.tmp
